@@ -1,2 +1,2 @@
 # conflict-sandbox
-LINE: original
+LINE: from B
