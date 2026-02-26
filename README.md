@@ -1,2 +1,5 @@
 # conflict-sandbox
-LINE: from A
+LINE: resolved(A + B)
+
+
+
